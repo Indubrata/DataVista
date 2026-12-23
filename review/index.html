@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DataVista • Manipal waterfront | Model review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#251731;color:#fff5e9;font:14px system-ui;overflow:hidden}canvas{display:block}header,footer,aside{position:fixed;z-index:2}header{top:24px;left:3%;text-shadow:0 2px 8px #201529;font-size:11px;font-weight:700;letter-spacing:2px;pointer-events:none}header strong{display:block;font:italic 900 29px Arial;letter-spacing:-1.5px}footer{bottom:20px;width:100%;text-align:center;pointer-events:none}nav,aside{background:#181727e8;border:1px solid #ffffff36;box-shadow:0 8px 30px #11082044;border-radius:18px;padding:6px;pointer-events:auto}nav{display:inline-flex;gap:2px}button{font:600 14px system-ui;color:inherit;background:none;border:none;padding:11px 14px;border-radius:13px;cursor:pointer}button:hover{background:#ffffff20}button.active{background:#ffcc99;color:#30172c}aside{bottom:96px;left:3%;width:min(310px,94%);padding:20px}aside b{color:#7ff5df;font-size:11px;letter-spacing:1px}aside h2{margin:7px 0}aside button{float:right;padding:2px 8px}#hint{margin-bottom:12px;text-shadow:0 1px 5px black,0 1px 10px black;font-weight:600}small{opacity:.75} @media(max-width:620px){button{padding:10px 7px;font-size:12px}header{top:12px}aside{padding:12px;bottom:82px}#hint{font-size:11px}footer{bottom:12px}}
+</style>
+<header><strong>DataVista</strong>MIT MANIPAL &nbsp; / &nbsp; MODEL REVIEW</header><aside hidden></aside><footer><div id="hint">Loading the waterfront…</div><nav><button id="walk">Walk</button></nav></footer>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type="module">import('./scene.js').catch(e=>document.querySelector('#hint').textContent=e.message)</script>
+<style>
+#walk{background:#ffd39f;color:#241e24;margin-right:4px}#dot{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);width:7px;height:7px;background:white;border:1px solid #333;border-radius:100%;pointer-events:none}#dot.hot{width:14px;height:14px;background:#ffcd86;box-shadow:0 0 0 4px #0004}
+#pad{position:fixed;left:18px;bottom:120px;touch-action:none;width:138px;text-align:center}
+#pad button{background:#111a;margin:1px;touch-action:none;width:44px;height:44px;padding:0}
+@media(hover:hover) and (pointer:fine){#pad{display:none}}
+.walking canvas{touch-action:none;cursor:grab}.walking canvas:active{cursor:grabbing}
+#hint{display:table;background:#151321bd;margin:0 auto 10px;padding:7px 13px;border-radius:12px}#hint[hidden]{display:none}
+@media(max-width:550px){nav{max-width:98vw}nav button{padding:9px 5px}.walking nav button:nth-child(n+4){display:none}.walking aside{bottom:auto;top:75px}}
+</style>
+<div hidden id="dot"></div><div hidden id="pad"><button data-key="w">▲</button><br><button data-key="a">◀</button><button data-key="s">▼</button><button data-key="d">▶</button></div>

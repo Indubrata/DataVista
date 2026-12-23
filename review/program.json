@@ -1,0 +1,9 @@
+[
+  {"id":"day_01","poster":"PYTHON","sample":"Explore a dataset with Python","guide":"Workshop mentor","prop":"Laptop"},
+  {"id":"day_02","poster":"SQL LAB","sample":"SQL query challenge","guide":"Analyst","prop":"Dispatch terminal"},
+  {"id":"day_03","poster":"POWER BI","sample":"Build a Power BI dashboard","guide":"Data storyteller","prop":"Digital billboard"},
+  {"id":"day_04","poster":"AI LAB","sample":"Hands-on AI workshop","guide":"Lab mentor","prop":"Demo station"},
+  {"id":"day_05","poster":"KEYNOTE","sample":"Industry speaker session","guide":"Stage manager","prop":"Microphone"},
+  {"id":"day_06","poster":"CAREERS","sample":"Internship talks and résumé clinic","guide":"Alumni volunteer","prop":"Portfolio"},
+  {"id":"day_07","poster":"HACKATHON","sample":"Team hackathon and demo night","guide":"Hackathon coordinator","prop":"Countdown clock"}
+]
